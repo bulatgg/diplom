@@ -10,7 +10,7 @@ import { calculateBmi, getBmiStatus, getWeightDeltaText } from '@/lib/body-metri
 
 function formatGoal(goal: string | null) {
   if (goal === 'gain_muscle') {
-    return 'Накачаться';
+    return 'Набор мышечной массы';
   }
 
   if (goal === 'lose_weight') {
@@ -22,15 +22,15 @@ function formatGoal(goal: string | null) {
 
 function formatLevel(level: string | null) {
   if (level === 'beginner') {
-    return 'Нуб';
+    return 'Новичок';
   }
 
   if (level === 'intermediate') {
-    return 'Средний';
+    return 'Продолжающий';
   }
 
   if (level === 'advanced') {
-    return 'Про';
+    return 'Продвинутый';
   }
 
   return 'Не выбрано';
@@ -47,7 +47,7 @@ export default function SummaryScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Итог" title="Профиль готов" subtitle="Вот данные, которые мы сохранили локально. На их основе дальше будем строить тренировочный план.">
+    <OnboardingScreen eyebrow="Итог" title="Профиль готов" subtitle="Проверь данные перед началом тренировочного плана.">
       <View style={styles.summaryCard}>
         <SummaryRow label="Цель" value={formatGoal(profile.goal)} />
         <SummaryRow label="Зоны" value={profile.muscleGroups.join(', ') || 'Все тело'} />
@@ -56,7 +56,7 @@ export default function SummaryScreen() {
         <SummaryRow label="Желаемый вес" value={`${profile.targetWeightKg} кг`} />
         <SummaryRow label="ИМТ" value={`${bmi.toFixed(1)} - ${getBmiStatus(bmi)}`} />
         <SummaryRow label="Форма" value={formatLevel(profile.fitnessLevel)} />
-        <SummaryRow label="1ПМ" value={`${profile.strengthTest.estimatedOneRepMax.toFixed(1)} кг`} />
+        <SummaryRow label="1ПМ" value={profile.strengthTest.skipped ? 'Пропущен, веса будут рассчитаны по уровню' : `${profile.strengthTest.estimatedOneRepMax.toFixed(1)} кг`} />
         <SummaryRow label="Тренировки" value={`${profile.trainingDaysPerWeek} раз/нед`} />
         <SummaryRow label="Оборудование" value={profile.equipment.join(', ') || 'Не выбрано'} />
       </View>

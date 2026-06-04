@@ -10,8 +10,8 @@ import { AthleteLevel } from '@/types/fitness';
 
 const levels: { label: string; value: AthleteLevel }[] = [
   { label: 'Новичок', value: 'beginner' },
-  { label: 'Средний', value: 'intermediate' },
-  { label: 'Опытный', value: 'advanced' },
+  { label: 'Продолжающий', value: 'intermediate' },
+  { label: 'Продвинутый', value: 'advanced' },
 ];
 
 export default function PredictScreen() {
@@ -36,7 +36,7 @@ export default function PredictScreen() {
     <AppScreen keyboardShouldPersistTaps="handled">
       <Text style={styles.title}>Прогноз жима</Text>
       <Text style={styles.subtitle}>
-        Первый рабочий алгоритм приложения: оценка 1RM и прогноз результата через две недели.
+        Оценка 1ПМ и реалистичный прогноз результата через две недели.
       </Text>
 
       <Card style={styles.inputCard}>
@@ -91,8 +91,7 @@ export default function PredictScreen() {
           {prediction.optimisticOneRepMax.toFixed(1)} кг
         </Text>
         <Text style={styles.note}>
-          Формула учитывает уровень, регулярность и восстановление. Позже добавим сон, вес тела,
-          историю тренировок и фактическое выполнение плана.
+          Формула учитывает уровень подготовки, регулярность тренировок и восстановление.
         </Text>
       </Card>
     </AppScreen>

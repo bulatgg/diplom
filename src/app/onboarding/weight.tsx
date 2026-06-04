@@ -50,7 +50,7 @@ export default function WeightScreen() {
         <Text style={styles.metricLabel}>Текущий ИМТ</Text>
         <Text style={styles.metricValue}>{bmi.toFixed(1)}</Text>
         <Text style={styles.metricText}>Оценка: {getBmiStatus(bmi)}</Text>
-        <Text style={styles.metricHint}>Сохраняем внутри: {profile.weightKg} кг</Text>
+        <Text style={styles.metricHint}>Текущее значение: {profile.weightKg} кг</Text>
       </View>
       <PrimaryButton label="Продолжить" onPress={() => router.push('/onboarding/target-weight')} />
     </OnboardingScreen>

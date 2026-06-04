@@ -22,7 +22,7 @@ export default function TargetWeightScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 6" title="Какой вес хочешь?" subtitle="Это поможет понять направление: набор, снижение или поддержание веса.">
+    <OnboardingScreen eyebrow="Шаг 6" title="Укажи желаемый вес" subtitle="Это поможет понять направление: набор, снижение или поддержание веса.">
       <NumberRuler
         value={displayedTargetWeight}
         suffix={isMetric ? 'кг' : 'lb'}
@@ -34,7 +34,7 @@ export default function TargetWeightScreen() {
       <View style={styles.card}>
         <Text style={styles.cardTitle}>Что это значит</Text>
         <Text style={styles.cardText}>{getWeightDeltaText(profile.weightKg, profile.targetWeightKg)}</Text>
-        <Text style={styles.hint}>Сохраняем внутри: {profile.targetWeightKg} кг</Text>
+        <Text style={styles.hint}>Целевое значение: {profile.targetWeightKg} кг</Text>
       </View>
       <PrimaryButton label="Продолжить" onPress={() => router.push('/onboarding/level')} />
     </OnboardingScreen>

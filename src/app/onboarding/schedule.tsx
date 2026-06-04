@@ -28,7 +28,7 @@ export default function ScheduleScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 9" title="Как часто тренироваться?" subtitle="Выбери количество тренировок и удобные дни. Это станет основой будущего плана.">
+    <OnboardingScreen eyebrow="Шаг 9" title="Как часто тренироваться?" subtitle="Выбери количество тренировок и удобные дни. Это станет основой плана.">
       <NumberRuler value={profile.trainingDaysPerWeek} suffix="раза в неделю" min={1} max={7} onChange={(trainingDaysPerWeek) => updateProfile({ trainingDaysPerWeek })} />
       <View style={styles.dayGrid}>
         {days.map((day) => {

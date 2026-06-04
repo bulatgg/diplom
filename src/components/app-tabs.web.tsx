@@ -8,11 +8,9 @@ import { ThemedView } from './themed-view';
 
 const tabs = [
   { name: 'home', href: '/home', label: 'Главная' },
-  { name: 'workouts', href: '/workouts', label: 'Планы' },
   { name: 'exercises', href: '/exercises', label: 'Упражнения' },
   { name: 'builder', href: '/builder', label: 'Создать' },
-  { name: 'predict', href: '/predict', label: 'Прогноз' },
-  { name: 'community', href: '/community', label: 'Обмен' },
+  { name: 'report', href: '/report', label: 'Отчет' },
   { name: 'profile', href: '/profile', label: 'Профиль' },
 ] as const;
 

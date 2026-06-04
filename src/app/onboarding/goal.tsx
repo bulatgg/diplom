@@ -8,7 +8,7 @@ import { useOnboarding } from '@/context/onboarding-context';
 import { OnboardingGoal } from '@/types/onboarding';
 
 const goals: { value: OnboardingGoal; title: string; description: string }[] = [
-  { value: 'gain_muscle', title: 'Накачаться', description: 'Больше силовых тренировок, прогрессия нагрузки и набор массы.' },
+  { value: 'gain_muscle', title: 'Набор мышечной массы', description: 'Силовые тренировки, прогрессия нагрузки и развитие мышц.' },
   { value: 'lose_weight', title: 'Похудеть', description: 'Больше регулярности, контроля объема и расхода энергии.' },
 ];
 
@@ -27,7 +27,7 @@ export default function GoalScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 2" title="Какая главная цель?" subtitle="Для MVP оставляем два понятных направления, а позже добавим силу, выносливость и здоровье.">
+    <OnboardingScreen eyebrow="Шаг 2" title="Какая главная цель?" subtitle="Выбери направление, под которое будет подобран тренировочный план.">
       {goals.map((goal) => (
         <OptionCard
           key={goal.value}

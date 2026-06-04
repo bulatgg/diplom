@@ -1,50 +1,57 @@
+import { Link } from 'expo-router';
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { AppScreen } from '@/components/fitness/app-screen';
 import { Card } from '@/components/fitness/card';
 import { Spacing } from '@/constants/theme';
-import { exercises, workoutTemplates } from '@/data/fitness';
-import { getTrainingWeight } from '@/lib/strength';
-
-const demoOneRepMax = 95;
+import { trainingCycle } from '@/data/training-cycle';
 
 export default function WorkoutsScreen() {
   return (
     <AppScreen>
       <Text style={styles.title}>Планы тренировок</Text>
       <Text style={styles.subtitle}>
-        Пока это моковые шаблоны. Позже здесь появятся фильтры по цели, месту, уровню и сохранение
-        в профиль пользователя.
+        Текущий цикл на {trainingCycle.weeks} недели. План адаптируется под анкету, уровень подготовки и историю тренировок.
       </Text>
 
-      {workoutTemplates.map((template) => (
-        <Card key={template.id} style={styles.card}>
-          <View style={styles.cardHeader}>
-            <Text style={styles.templateTitle}>{template.title}</Text>
-            <Text style={styles.badge}>{template.place === 'gym' ? 'зал' : 'дом'}</Text>
+      <Card style={styles.cycleCard}>
+        <Text style={styles.eyebrow}>Активный цикл</Text>
+        <Text style={styles.cycleTitle}>{trainingCycle.title}</Text>
+        <Text style={styles.description}>{trainingCycle.description}</Text>
+        <View style={styles.metaRow}>
+          <Text style={styles.metaBadge}>{trainingCycle.daysPerWeek} дн/нед</Text>
+          <Text style={styles.metaBadge}>{trainingCycle.weeks} недели</Text>
+          <Text style={styles.metaBadge}>зал</Text>
+        </View>
+        <Link href="/active-workout" asChild>
+          <Pressable style={styles.startButton}>
+            <Text style={styles.startButtonText}>Начать день 1</Text>
+          </Pressable>
+        </Link>
+      </Card>
+
+      {trainingCycle.days.map((day) => (
+        <Card key={day.id} style={styles.dayCard}>
+          <View style={styles.dayHeader}>
+            <View style={styles.dayNumber}>
+              <Text style={styles.dayNumberText}>{day.dayNumber}</Text>
+            </View>
+            <View style={styles.dayTitleWrapper}>
+              <Text style={styles.dayTitle}>{day.title}</Text>
+              <Text style={styles.dayFocus}>{day.focus}</Text>
+            </View>
           </View>
-          <Text style={styles.description}>{template.description}</Text>
-          <Text style={styles.meta}>
-            {template.daysPerWeek} дн/нед · {template.level} · лайков: {template.likes}
-          </Text>
 
           <View style={styles.exerciseList}>
-            {template.exercises.map((item) => {
-              const exercise = exercises.find((entry) => entry.id === item.exerciseId);
-              const weight = item.intensityPercent
-                ? `${getTrainingWeight(demoOneRepMax, item.intensityPercent)} кг`
-                : 'по самочувствию';
-
-              return (
-                <View key={`${template.id}-${item.exerciseId}`} style={styles.exerciseRow}>
-                  <Text style={styles.exerciseName}>{exercise?.name ?? item.exerciseId}</Text>
-                  <Text style={styles.exerciseParams}>
-                    {item.sets}x{item.reps} · {weight} · отдых {item.restSeconds}с
-                  </Text>
-                </View>
-              );
-            })}
+            {day.exercises.map((exercise) => (
+              <View key={exercise.id} style={styles.exerciseRow}>
+                <Text style={styles.exerciseName}>{exercise.name}</Text>
+                <Text style={styles.exerciseParams}>
+                  {exercise.sets.length} подхода · {exercise.equipment} · отдых {exercise.restSeconds}с
+                </Text>
+              </View>
+            ))}
           </View>
         </Card>
       ))}
@@ -64,29 +71,21 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     fontWeight: '500',
   },
-  card: {
+  cycleCard: {
     gap: Spacing.two,
+    backgroundColor: '#F6FFC9',
   },
-  cardHeader: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    justifyContent: 'space-between',
-    gap: Spacing.two,
-  },
-  templateTitle: {
-    flex: 1,
-    color: '#17211A',
-    fontSize: 22,
-    fontWeight: '900',
-  },
-  badge: {
-    overflow: 'hidden',
-    paddingHorizontal: 10,
-    paddingVertical: 5,
-    borderRadius: 999,
-    backgroundColor: '#E7F6D3',
-    color: '#45582D',
+  eyebrow: {
+    color: '#6C792F',
     fontSize: 12,
+    fontWeight: '900',
+    letterSpacing: 0.8,
+    textTransform: 'uppercase',
+  },
+  cycleTitle: {
+    color: '#17211A',
+    fontSize: 26,
+    lineHeight: 31,
     fontWeight: '900',
   },
   description: {
@@ -95,14 +94,70 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     fontWeight: '500',
   },
-  meta: {
-    color: '#7A8177',
+  metaRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: Spacing.two,
+  },
+  metaBadge: {
+    overflow: 'hidden',
+    paddingHorizontal: 12,
+    paddingVertical: 7,
+    borderRadius: 999,
+    backgroundColor: '#E7F6D3',
+    color: '#45582D',
+    fontSize: 12,
+    fontWeight: '900',
+  },
+  startButton: {
+    alignSelf: 'flex-start',
+    marginTop: Spacing.two,
+    paddingHorizontal: Spacing.three,
+    paddingVertical: 13,
+    borderRadius: 999,
+    backgroundColor: '#17211A',
+  },
+  startButtonText: {
+    color: '#F8FFE9',
+    fontWeight: '900',
+  },
+  dayCard: {
+    gap: Spacing.three,
+  },
+  dayHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.two,
+  },
+  dayNumber: {
+    width: 54,
+    height: 54,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 18,
+    backgroundColor: '#17211A',
+  },
+  dayNumberText: {
+    color: '#DFF5CB',
+    fontSize: 24,
+    fontWeight: '900',
+  },
+  dayTitleWrapper: {
+    flex: 1,
+  },
+  dayTitle: {
+    color: '#17211A',
+    fontSize: 21,
+    fontWeight: '900',
+  },
+  dayFocus: {
+    marginTop: 3,
+    color: '#66705F',
     fontSize: 13,
-    fontWeight: '700',
+    fontWeight: '800',
   },
   exerciseList: {
     gap: Spacing.two,
-    marginTop: Spacing.one,
   },
   exerciseRow: {
     padding: Spacing.two,
@@ -111,7 +166,7 @@ const styles = StyleSheet.create({
   },
   exerciseName: {
     color: '#17211A',
-    fontWeight: '800',
+    fontWeight: '900',
   },
   exerciseParams: {
     marginTop: 3,

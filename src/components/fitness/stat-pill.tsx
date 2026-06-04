@@ -11,7 +11,7 @@ type StatPillProps = {
 export function StatPill({ label, value }: StatPillProps) {
   return (
     <View style={styles.container}>
-      <Text style={styles.value}>{value}</Text>
+      <Text style={styles.value} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.72}>{value}</Text>
       <Text style={styles.label}>{label}</Text>
     </View>
   );

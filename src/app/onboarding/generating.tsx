@@ -27,7 +27,7 @@ export default function GeneratingScreen() {
   }, [router]);
 
   return (
-    <OnboardingScreen eyebrow="Почти готово" title="Разрабатываем индивидуальный план" subtitle="Пока это заглушка генерации. Позже здесь будет реальный алгоритм подбора тренировок.">
+    <OnboardingScreen eyebrow="Почти готово" title="Подбираем тренировочный план" subtitle="Анализируем анкету, уровень подготовки и доступное оборудование.">
       <View style={styles.progressCard}>
         <View style={styles.progressTrack}>
           <View style={[styles.progressFill, { width: `${progress}%` }]} />

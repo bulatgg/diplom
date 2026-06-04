@@ -9,11 +9,9 @@ const exploreIcon = require('@/assets/images/tabIcons/explore.png');
 
 const tabs = [
   { name: 'home', title: 'Главная', icon: homeIcon },
-  { name: 'workouts', title: 'Планы', icon: exploreIcon },
   { name: 'exercises', title: 'Упражнения', icon: exploreIcon },
   { name: 'builder', title: 'Создать', icon: exploreIcon },
-  { name: 'predict', title: 'Прогноз', icon: exploreIcon },
-  { name: 'community', title: 'Обмен', icon: exploreIcon },
+  { name: 'report', title: 'Отчет', icon: exploreIcon },
   { name: 'profile', title: 'Профиль', icon: homeIcon },
 ] as const;
 
@@ -61,6 +59,9 @@ export default function AppTabs() {
           }}
         />
       ))}
+      <Tabs.Screen name="workouts" options={{ href: null }} />
+      <Tabs.Screen name="predict" options={{ href: null }} />
+      <Tabs.Screen name="community" options={{ href: null }} />
     </Tabs>
   );
 }

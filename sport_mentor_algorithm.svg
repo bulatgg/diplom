@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1420" viewBox="0 0 1400 1420">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2D6B93"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4F7A35"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C9862B"/>
+    </marker>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #17324D; }
+      .box-title { font: 700 17px Arial, sans-serif; fill: #17324D; }
+      .box-text { font: 600 14px Arial, sans-serif; fill: #17211A; }
+      .small { font: 700 13px Arial, sans-serif; fill: #17211A; }
+      .blue-line { stroke: #2D6B93; stroke-width: 3; fill: none; marker-end: url(#arrow-blue); }
+      .green-line { stroke: #4F7A35; stroke-width: 3; fill: none; marker-end: url(#arrow-green); }
+      .orange-line { stroke: #C9862B; stroke-width: 3; fill: none; marker-end: url(#arrow-orange); }
+      .gray-line { stroke: #8AA6B8; stroke-width: 3; fill: none; marker-end: url(#arrow-blue); }
+    </style>
+  </defs>
+
+  <rect width="1400" height="1420" fill="#FFFFFF"/>
+  <text x="700" y="45" text-anchor="middle" class="title">Схема работы алгоритма Sport Mentor</text>
+
+  <g id="start">
+    <ellipse cx="700" cy="105" rx="95" ry="35" fill="#DFF5CB" stroke="#4F7A35" stroke-width="2"/>
+    <text x="700" y="111" text-anchor="middle" class="box-title">Старт</text>
+  </g>
+
+  <g id="onboarding">
+    <rect x="520" y="165" width="360" height="90" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="700" y="195" text-anchor="middle" class="box-title">Анкета пользователя</text>
+    <text x="700" y="220" text-anchor="middle" class="box-text">цель, пол, рост, вес, уровень</text>
+    <text x="700" y="240" text-anchor="middle" class="box-text">место, оборудование, частота</text>
+  </g>
+
+  <g id="decision">
+    <polygon points="700,300 850,370 700,440 550,370" fill="#FFF1D6" stroke="#C9862B" stroke-width="2"/>
+    <text x="700" y="366" text-anchor="middle" class="box-title">Пользователь</text>
+    <text x="700" y="390" text-anchor="middle" class="box-title">знает 1ПМ?</text>
+  </g>
+
+  <g id="one-rm">
+    <rect x="185" y="330" width="280" height="80" rx="16" fill="#FFFFFF" stroke="#2D6B93" stroke-width="2"/>
+    <text x="325" y="360" text-anchor="middle" class="box-title">Расчет 1ПМ</text>
+    <text x="325" y="386" text-anchor="middle" class="box-text">по весу и повторениям</text>
+  </g>
+
+  <g id="defaults">
+    <rect x="935" y="330" width="280" height="80" rx="16" fill="#FFFFFF" stroke="#2D6B93" stroke-width="2"/>
+    <text x="1075" y="360" text-anchor="middle" class="box-title">Стартовые веса</text>
+    <text x="1075" y="386" text-anchor="middle" class="box-text">по полу и уровню</text>
+  </g>
+
+  <g id="profile">
+    <rect x="520" y="485" width="360" height="80" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="700" y="515" text-anchor="middle" class="box-title">Формирование профиля</text>
+    <text x="700" y="542" text-anchor="middle" class="box-text">анкета + силовые показатели + цель</text>
+  </g>
+
+  <g id="cycles">
+    <rect x="80" y="610" width="330" height="90" rx="18" fill="#F7F9FB" stroke="#8AA6B8" stroke-width="2"/>
+    <text x="245" y="640" text-anchor="middle" class="box-title">Библиотека циклов</text>
+    <text x="245" y="665" text-anchor="middle" class="box-text">дом / зал</text>
+    <text x="245" y="685" text-anchor="middle" class="box-text">масса / похудение / сила</text>
+  </g>
+
+  <g id="score">
+    <rect x="520" y="610" width="360" height="90" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="700" y="640" text-anchor="middle" class="box-title">Оценка циклов</text>
+    <text x="700" y="665" text-anchor="middle" class="box-text">цель + место + уровень</text>
+    <text x="700" y="685" text-anchor="middle" class="box-text">оборудование + частота</text>
+  </g>
+
+  <g id="sort">
+    <rect x="990" y="610" width="300" height="90" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="1140" y="640" text-anchor="middle" class="box-title">Сортировка</text>
+    <text x="1140" y="665" text-anchor="middle" class="box-text">рекомендаций</text>
+    <text x="1140" y="685" text-anchor="middle" class="box-text">выбор лучшего цикла</text>
+  </g>
+
+  <g id="active-cycle">
+    <rect x="520" y="745" width="360" height="80" rx="18" fill="#DFF5CB" stroke="#4F7A35" stroke-width="2"/>
+    <text x="700" y="775" text-anchor="middle" class="box-title">Активный цикл</text>
+    <text x="700" y="802" text-anchor="middle" class="box-text">30 дней: тренировки и отдых</text>
+  </g>
+
+  <g id="history">
+    <rect x="80" y="865" width="330" height="90" rx="18" fill="#F7F9FB" stroke="#8AA6B8" stroke-width="2"/>
+    <text x="245" y="895" text-anchor="middle" class="box-title">История тренировок</text>
+    <text x="245" y="920" text-anchor="middle" class="box-text">подходы, объем</text>
+    <text x="245" y="940" text-anchor="middle" class="box-text">пропуски, замены</text>
+  </g>
+
+  <g id="personalize">
+    <rect x="520" y="865" width="360" height="90" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="700" y="895" text-anchor="middle" class="box-title">Персонализация дня</text>
+    <text x="700" y="920" text-anchor="middle" class="box-text">рабочие веса от 1ПМ</text>
+    <text x="700" y="940" text-anchor="middle" class="box-text">уровня, пола и истории</text>
+  </g>
+
+  <g id="workout">
+    <rect x="990" y="865" width="300" height="90" rx="18" fill="#FFFFFF" stroke="#2D6B93" stroke-width="2"/>
+    <text x="1140" y="895" text-anchor="middle" class="box-title">Выполнение</text>
+    <text x="1140" y="920" text-anchor="middle" class="box-text">отметка подходов</text>
+    <text x="1140" y="940" text-anchor="middle" class="box-text">веса и повторов</text>
+  </g>
+
+  <g id="save">
+    <rect x="990" y="1010" width="300" height="80" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="1140" y="1040" text-anchor="middle" class="box-title">Сохранение результата</text>
+    <text x="1140" y="1067" text-anchor="middle" class="box-text">время, объем, подходы</text>
+  </g>
+
+  <g id="analysis">
+    <rect x="520" y="1010" width="360" height="80" rx="18" fill="#FFF1D6" stroke="#C9862B" stroke-width="2"/>
+    <text x="700" y="1040" text-anchor="middle" class="box-title">Анализ выполнения</text>
+    <text x="700" y="1067" text-anchor="middle" class="box-text">повысить / повторить / снизить вес</text>
+  </g>
+
+  <g id="strength">
+    <rect x="80" y="1010" width="330" height="80" rx="18" fill="#FFF1D6" stroke="#C9862B" stroke-width="2"/>
+    <text x="245" y="1040" text-anchor="middle" class="box-title">Силовой профиль</text>
+    <text x="245" y="1067" text-anchor="middle" class="box-text">жим, присед, тяга</text>
+  </g>
+
+  <g id="next">
+    <rect x="520" y="1140" width="360" height="80" rx="18" fill="#DFF5CB" stroke="#4F7A35" stroke-width="2"/>
+    <text x="700" y="1170" text-anchor="middle" class="box-title">Коррекция следующей тренировки</text>
+    <text x="700" y="1197" text-anchor="middle" class="box-text">новые веса и рекомендации</text>
+  </g>
+
+  <g id="storage">
+    <rect x="80" y="1140" width="330" height="80" rx="18" fill="#F7F9FB" stroke="#8AA6B8" stroke-width="2"/>
+    <text x="245" y="1170" text-anchor="middle" class="box-title">SQLite / Supabase</text>
+    <text x="245" y="1197" text-anchor="middle" class="box-text">профиль, тренировки, история, вес</text>
+  </g>
+
+  <g id="report">
+    <rect x="990" y="1140" width="300" height="80" rx="18" fill="#EAF3FB" stroke="#2D6B93" stroke-width="2"/>
+    <text x="1140" y="1170" text-anchor="middle" class="box-title">Отчет и аналитика</text>
+    <text x="1140" y="1197" text-anchor="middle" class="box-text">календарь, объем, мышцы</text>
+  </g>
+
+  <g id="end">
+    <ellipse cx="700" cy="1310" rx="150" ry="42" fill="#DFF5CB" stroke="#4F7A35" stroke-width="2"/>
+    <text x="700" y="1302" text-anchor="middle" class="box-title">Следующая тренировка</text>
+    <text x="700" y="1326" text-anchor="middle" class="box-text">с учетом новых данных</text>
+  </g>
+
+  <line x1="700" y1="140" x2="700" y2="165" class="blue-line"/>
+  <line x1="700" y1="255" x2="700" y2="300" class="blue-line"/>
+  <path d="M550 370 L465 370" class="blue-line"/><text x="505" y="355" class="small">Да</text>
+  <path d="M850 370 L935 370" class="blue-line"/><text x="890" y="355" class="small">Нет</text>
+  <path d="M325 410 C325 465 520 455 620 485" class="blue-line"/>
+  <path d="M1075 410 C1075 465 880 455 780 485" class="blue-line"/>
+  <line x1="700" y1="565" x2="700" y2="610" class="blue-line"/>
+  <line x1="410" y1="655" x2="520" y2="655" class="gray-line"/>
+  <line x1="880" y1="655" x2="990" y2="655" class="blue-line"/>
+  <path d="M1140 700 C1140 740 880 740 760 745" class="green-line"/>
+  <line x1="700" y1="825" x2="700" y2="865" class="blue-line"/>
+  <line x1="410" y1="910" x2="520" y2="910" class="gray-line"/>
+  <line x1="880" y1="910" x2="990" y2="910" class="blue-line"/>
+  <line x1="1140" y1="955" x2="1140" y2="1010" class="blue-line"/>
+  <line x1="990" y1="1050" x2="880" y2="1050" class="orange-line"/>
+  <line x1="520" y1="1050" x2="410" y2="1050" class="orange-line"/>
+  <line x1="700" y1="1090" x2="700" y2="1140" class="orange-line"/>
+  <line x1="245" y1="1090" x2="245" y2="1140" class="green-line"/>
+  <path d="M1140 1090 C1140 1135 410 1115 300 1140" class="green-line"/>
+  <line x1="410" y1="1180" x2="990" y2="1180" class="blue-line"/>
+  <line x1="700" y1="1220" x2="700" y2="1268" class="green-line"/>
+  <path d="M700 1352 C430 1380 410 930 520 910" stroke="#4F7A35" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow-green)"/>
+</svg>

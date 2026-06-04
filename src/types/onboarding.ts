@@ -11,6 +11,7 @@ export type StrengthTest = {
   weightKg: number;
   reps: number;
   estimatedOneRepMax: number;
+  skipped?: boolean;
 };
 
 export type OnboardingProfile = {

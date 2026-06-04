@@ -6,7 +6,7 @@ import { Colors, Spacing } from '@/constants/theme';
 
 export function AppScreen({ children, ...props }: ScrollViewProps) {
   return (
-    <SafeAreaView style={styles.safeArea}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={styles.safeArea}>
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false} {...props}>
         <View style={styles.backgroundGlow} />
         {children}

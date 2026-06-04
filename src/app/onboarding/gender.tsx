@@ -8,9 +8,9 @@ import { useOnboarding } from '@/context/onboarding-context';
 import { Gender } from '@/types/onboarding';
 
 const options: { value: Gender; title: string; description: string }[] = [
-  { value: 'male', title: 'Мужской', description: 'Для расчета нормы веса и тренировочного профиля.' },
-  { value: 'female', title: 'Женский', description: 'Для более точной оценки параметров тела.' },
-  { value: 'none', title: 'Не указывать', description: 'Можно пропустить, если не хочешь выбирать.' },
+  { value: 'male', title: 'Мужской', description: 'Учитывается при расчете стартовой нагрузки.' },
+  { value: 'female', title: 'Женский', description: 'Помогает точнее подобрать рекомендации.' },
+  { value: 'none', title: 'Не указывать', description: 'Продолжить без указания пола.' },
 ];
 
 export default function GenderScreen() {
@@ -28,7 +28,7 @@ export default function GenderScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 1" title="Укажи пол" subtitle="Пока это влияет только на сохраненный профиль, позже добавим более точные рекомендации.">
+    <OnboardingScreen eyebrow="Шаг 1" title="Укажи пол" subtitle="Пол помогает точнее подобрать стартовые рекомендации.">
       {options.map((option) => (
         <OptionCard
           key={option.value}

@@ -10,13 +10,15 @@ export default function WelcomeScreen() {
   const router = useRouter();
 
   return (
-    <OnboardingScreen title="Приложение для занятий спортом" subtitle="Настроим цель, уровень, оборудование и первые силовые показатели, чтобы потом собрать персональный план.">
+    <OnboardingScreen
+      title="Приложение для занятий спортом"
+      subtitle="Персональный помощник для тренировок дома и в зале. Настроим цель, уровень и доступное оборудование.">
       <View style={styles.heroMark}>
         <Text style={styles.heroText}>SM</Text>
       </View>
       <View style={styles.footer}>
         <PrimaryButton label="Начать" onPress={() => router.push('/onboarding/gender')} />
-        <PrimaryButton label="Уже есть аккаунт" variant="ghost" onPress={() => {}} />
+        <PrimaryButton label="Уже есть аккаунт" variant="ghost" onPress={() => router.push('/login')} />
       </View>
     </OnboardingScreen>
   );

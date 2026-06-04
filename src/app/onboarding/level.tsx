@@ -7,9 +7,9 @@ import { useOnboarding } from '@/context/onboarding-context';
 import { FitnessLevel } from '@/types/onboarding';
 
 const levels: { value: FitnessLevel; title: string; description: string }[] = [
-  { value: 'beginner', title: 'Нуб', description: 'Тренировок мало или был большой перерыв.' },
-  { value: 'intermediate', title: 'Средний', description: 'Уже есть опыт и базовая техника.' },
-  { value: 'advanced', title: 'Про', description: 'Тренируешься стабильно и понимаешь рабочие веса.' },
+  { value: 'beginner', title: 'Новичок', description: 'Тренировок мало или был большой перерыв.' },
+  { value: 'intermediate', title: 'Продолжающий', description: 'Уже есть опыт и базовая техника.' },
+  { value: 'advanced', title: 'Продвинутый', description: 'Тренируешься стабильно и понимаешь рабочие веса.' },
 ];
 
 export default function LevelScreen() {
@@ -22,7 +22,7 @@ export default function LevelScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 7" title="В какой ты форме?" subtitle="Уровень будет влиять на прогноз и осторожность нагрузки.">
+    <OnboardingScreen eyebrow="Шаг 7" title="Выбери уровень подготовки" subtitle="Это поможет подобрать безопасную стартовую нагрузку.">
       {levels.map((level) => (
         <OptionCard
           key={level.value}

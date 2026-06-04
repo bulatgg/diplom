@@ -44,7 +44,7 @@ export default function HeightScreen() {
         precision={isMetric ? 0 : 1}
         onChange={updateHeight}
       />
-      <Text style={styles.hint}>Сохраняем внутри: {profile.heightCm} см</Text>
+      <Text style={styles.hint}>Текущее значение: {profile.heightCm} см</Text>
       <PrimaryButton label="Продолжить" onPress={() => router.push('/onboarding/weight')} />
     </OnboardingScreen>
   );

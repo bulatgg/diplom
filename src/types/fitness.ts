@@ -5,10 +5,18 @@ export type AthleteLevel = 'beginner' | 'intermediate' | 'advanced';
 export type Exercise = {
   id: string;
   name: string;
+  originalName?: string;
   muscleGroup: string;
   equipment: string;
   difficulty?: AthleteLevel;
   description?: string;
+  primaryMuscles?: string[];
+  secondaryMuscles?: string[];
+  technique?: string[];
+  mistakes?: string[];
+  imageUrl?: string;
+  gifUrl?: string;
+  source?: 'local' | 'exercisedb';
   place: TrainingPlace | 'both';
 };
 

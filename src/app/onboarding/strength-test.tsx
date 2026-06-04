@@ -28,10 +28,22 @@ export default function StrengthTestScreen() {
     const nextTest = {
       ...profile.strengthTest,
       ...patch,
+      skipped: false,
     };
 
     nextTest.estimatedOneRepMax = estimateOneRepMax(nextTest.weightKg, nextTest.reps);
     updateProfile({ strengthTest: nextTest });
+  }
+
+  async function skipStrengthTest() {
+    await updateProfile({
+      strengthTest: {
+        ...profile.strengthTest,
+        skipped: true,
+        estimatedOneRepMax: 0,
+      },
+    });
+    router.push('/onboarding/schedule');
   }
 
   return (
@@ -53,6 +65,9 @@ export default function StrengthTestScreen() {
         <Text style={styles.resultValue}>{oneRepMax.toFixed(1)} кг</Text>
       </View>
       <PrimaryButton label="Продолжить" onPress={() => router.push('/onboarding/schedule')} />
+      <Pressable style={styles.skipButton} onPress={skipStrengthTest}>
+        <Text style={styles.skipButtonText}>Пропустить, я не знаю свой 1ПМ</Text>
+      </Pressable>
     </OnboardingScreen>
   );
 }
@@ -94,5 +109,15 @@ const styles = StyleSheet.create({
     color: '#DFF5CB',
     fontSize: 42,
     fontWeight: '900',
+  },
+  skipButton: {
+    alignItems: 'center',
+    paddingVertical: Spacing.two,
+  },
+  skipButtonText: {
+    color: '#F8FFE9',
+    fontSize: 15,
+    fontWeight: '900',
+    textDecorationLine: 'underline',
   },
 });

@@ -36,7 +36,7 @@ export default function MusclesScreen() {
   }
 
   return (
-    <OnboardingScreen eyebrow="Шаг 3" title="Какие зоны проработать?" subtitle="Схему человека пока делаем упрощенно: кликабельные зоны подсвечиваются при выборе.">
+    <OnboardingScreen eyebrow="Шаг 3" title="Какие зоны проработать?" subtitle="Выбери все тело или отдельные зоны, которым хочешь уделить больше внимания.">
       <View style={styles.bodyMap}>
         {['Плечи', 'Грудь', 'Руки', 'Пресс', 'Спина', 'Ноги'].map((group) => {
           const selected = selectedGroups.includes(group) || selectedGroups.includes('Все тело');

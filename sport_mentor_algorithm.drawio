@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net" modified="2026-05-13T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="sport-mentor-algorithm" name="Схема работы алгоритма">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Схема работы алгоритма Sport Mentor" style="text;html=1;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;fontColor=#17324D;align=center;" vertex="1" parent="1">
+          <mxGeometry x="260" y="20" width="880" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Старт" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DFF5CB;strokeColor=#4F7A35;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="onboarding" value="Анкета пользователя&#xa;цель, пол, рост, вес, уровень, место, оборудование, частота" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="180" width="360" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="oneRmDecision" value="Пользователь знает 1ПМ?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF1D6;strokeColor=#C9862B;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="320" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="oneRmCalc" value="Расчет 1ПМ&#xa;по весу и повторениям" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="340" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="defaultWeights" value="Стартовые веса&#xa;по полу и уровню подготовки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="340" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" value="Формирование профиля&#xa;анкета + силовые показатели + цель" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="490" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cycles" value="Библиотека циклов&#xa;дом / зал, масса / похудение / сила" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FB;strokeColor=#8AA6B8;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="620" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="score" value="Оценка циклов&#xa;цель + место + уровень + оборудование + частота" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="620" width="360" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sort" value="Сортировка рекомендаций&#xa;выбор лучшего цикла" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="620" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="activeCycle" value="Активный цикл&#xa;30 дней: тренировки и отдых" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DFF5CB;strokeColor=#4F7A35;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="760" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="История тренировок&#xa;подходы, объем, пропуски, замены" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FB;strokeColor=#8AA6B8;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="890" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="personalize" value="Персонализация дня&#xa;рабочие веса от 1ПМ / уровня / пола / истории" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="890" width="360" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="workout" value="Выполнение тренировки&#xa;отметка подходов, веса и повторов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="890" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="save" value="Сохранение результата&#xa;время, объем, упражнения, подходы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="1030" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="analysis" value="Анализ выполнения&#xa;повысить / повторить / снизить вес" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1D6;strokeColor=#C9862B;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="1030" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="strength" value="Силовой профиль&#xa;жим, присед, тяга и другие паттерны" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1D6;strokeColor=#C9862B;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1030" width="330" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="next" value="Коррекция следующей тренировки&#xa;новые веса и рекомендации" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DFF5CB;strokeColor=#4F7A35;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="1160" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" value="SQLite / Supabase&#xa;профиль, тренировки, история, вес" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FB;strokeColor=#8AA6B8;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1160" width="330" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="Отчет и аналитика&#xa;календарь, объем, мышцы, вес, история" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FB;strokeColor=#2D6B93;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="1160" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Следующая тренировка&#xa;цикл повторяется с учетом новых данных" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DFF5CB;strokeColor=#4F7A35;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1300" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="start" target="onboarding"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="onboarding" target="oneRmDecision"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="Да" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;fontSize=12;fontStyle=1;" edge="1" parent="1" source="oneRmDecision" target="oneRmCalc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Нет" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;fontSize=12;fontStyle=1;" edge="1" parent="1" source="oneRmDecision" target="defaultWeights"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="oneRmCalc" target="profile"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="defaultWeights" target="profile"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="profile" target="score"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="endArrow=block;html=1;strokeColor=#8AA6B8;strokeWidth=2;" edge="1" parent="1" source="cycles" target="score"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="score" target="sort"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="endArrow=block;html=1;strokeColor=#4F7A35;strokeWidth=2;" edge="1" parent="1" source="sort" target="activeCycle"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="activeCycle" target="personalize"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" style="endArrow=block;html=1;strokeColor=#8AA6B8;strokeWidth=2;" edge="1" parent="1" source="history" target="personalize"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="personalize" target="workout"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="workout" target="save"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e15" style="endArrow=block;html=1;strokeColor=#C9862B;strokeWidth=2;" edge="1" parent="1" source="save" target="analysis"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e16" style="endArrow=block;html=1;strokeColor=#C9862B;strokeWidth=2;" edge="1" parent="1" source="analysis" target="strength"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e17" style="endArrow=block;html=1;strokeColor=#C9862B;strokeWidth=2;" edge="1" parent="1" source="analysis" target="next"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e18" style="endArrow=block;html=1;strokeColor=#4F7A35;strokeWidth=2;" edge="1" parent="1" source="strength" target="storage"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e19" style="endArrow=block;html=1;strokeColor=#4F7A35;strokeWidth=2;" edge="1" parent="1" source="save" target="storage"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e20" style="endArrow=block;html=1;strokeColor=#2D6B93;strokeWidth=2;" edge="1" parent="1" source="storage" target="report"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e21" style="endArrow=block;html=1;strokeColor=#4F7A35;strokeWidth=2;" edge="1" parent="1" source="next" target="end"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e22" style="endArrow=block;html=1;strokeColor=#4F7A35;strokeWidth=2;dashed=1;" edge="1" parent="1" source="end" target="personalize"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
